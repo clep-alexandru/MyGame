@@ -14,4 +14,9 @@
       <PackageReference Include="Silk.NET.Windowing.Sdl" Version="2.23.0" />
     </ItemGroup>
 
+    <ItemGroup>
+      <None Include="valid_guesses.csv" CopyToOutputDirectory="PreserveNewest" />
+      <None Include="valid_solutions.csv" CopyToOutputDirectory="PreserveNewest" />
+    </ItemGroup>
+
 </Project>
